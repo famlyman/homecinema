@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">HomeCinema</string>
+    <string name="row_apps">Apps</string>
+    <string name="row_episodes">New Episodes</string>
+    <string name="connect_trakt">Connect Trakt</string>
+    <string name="connect_simkl">Connect Simkl</string>
+    <string name="no_episodes">No episodes found. Connect Trakt or Simkl to see upcoming episodes.</string>
+    <string name="loading_episodes">Loading episodes…</string>
+    <string name="open_in_stremio">Open in Stremio</string>
+    <string name="stremio_not_installed">Stremio not installed</string>
+    <string name="app_not_installed">%1$s not installed</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_accounts">Accounts</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_apps_row">Apps Row</string>
+    <string name="settings_sync">Sync</string>
+    <string name="accent_color">Accent Color</string>
+    <string name="refresh_now">Refresh Now</string>
+    <string name="auto_sync_interval">Auto-sync interval</string>
+    <string name="hours_4">4 hours</string>
+    <string name="hours_12">12 hours</string>
+    <string name="hours_24">24 hours</string>
+    <string name="trakt_connected">Trakt connected</string>
+    <string name="trakt_disconnected">Trakt not connected</string>
+    <string name="simkl_connected">Simkl connected</string>
+    <string name="simkl_disconnected">Simkl not connected</string>
+    <string name="device_code_title">Authorize HomeCinema</string>
+    <string name="device_code_instructions">On your phone or computer, go to:\n%1$s\n\nEnter code:\n%2$s</string>
+    <string name="device_code_waiting">Waiting for authorization…</string>
+    <string name="device_code_success">Authorized! You can close this screen.</string>
+    <string name="device_code_error">Authorization failed: %1$s</string>
+    <string name="source_tra">Trakt</string>
+    <string name="source_simkl">Simkl</string>
+    <string name="season_episode_format">S%1$02dE%2$02d</string>
+</resources>
